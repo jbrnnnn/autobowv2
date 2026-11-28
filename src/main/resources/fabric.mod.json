@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "autobow",
+  "version": "${version}",
+  "name": "Auto Bow",
+  "description": "Penembak bow otomatis yang cerdas: whitelist mob, prediksi gerakan, peringatan durabilitas, dan GUI modern lewat Mod Menu.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/autobow/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.autobow.AutoBowClient"],
+    "modmenu": ["com.autobow.AutoBowModMenu"]
+  },
+  "mixins": ["autobow.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "modmenu": "*" },
+  "custom": { "modmenu": { "badges": ["client"] } }
+}
